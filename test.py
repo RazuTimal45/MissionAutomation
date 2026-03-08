@@ -188,7 +188,7 @@ def process_application(data, thread_id):
         driver.execute_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined});")
         
         log.info("Opening Nepal Mission application form...")
-        driver.get(f"http://localhost:8081/online-visa-missionManage/application?dob={DOB}")
+        driver.get(f"https://nepaliport-new.immigration.gov.np/online-visa-missionManage/application?dob={DOB}")
         
         wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, ".q-form")))
         time.sleep(0.5)
